@@ -1,0 +1,179 @@
+body {
+  font-family: Arial;
+  background: #f2f6ff;
+  margin: 0;
+}
+
+/* Navigation */
+.nav {
+  background: #003366;
+  padding: 15px;
+  display: flex;
+  gap: 25px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.nav a.active {
+  color: #ffdd55;
+}
+
+/* Home Page */
+.home-section {
+  text-align: center;
+  padding: 60px;
+}
+
+.cards {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  padding: 20px 40px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 20px;
+  color: #003366;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+#contactcard{
+  background: rgb(73, 232, 95);
+  color: rgb(3, 32, 249);
+}
+
+#todocard{
+  background: rgb(244, 52, 209);
+  color:rgb(255, 255, 255);
+}
+
+
+/* Contact Form */
+#contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.contact-container {
+    width: 100%;
+    max-width: 450px;
+    background: white;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #888;
+    font-size: 16px;
+}
+
+#contactForm button {
+    width: 100%;
+    padding: 12px;
+    background: #004aad;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#contactForm button:hover {
+    background: #003380;
+}
+
+#formStatus {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* To-Do */
+.todo-container {
+  text-align: center;
+  width: 350px;
+  margin: 50px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.todo-input {
+  display: flex;
+  gap: 10px;
+}
+
+#addTodo{
+  background-color:rgb(211, 241, 91);
+  padding-left:10px;
+  padding-top:5px;
+  padding-right:10px;
+  padding-bottom:5px;
+  border-radius:4px;
+}
+
+#todoList li {
+  background: #e8f0ff;
+  margin-top: 10px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+.contact form {
+    width: 90%;
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.contact button {
+    background-color: #004aad;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #003a85;
+}
+
+.status {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #00c853;   /* green success */
+    font-weight: 600;
+    text-align: center;
+}
+
+
